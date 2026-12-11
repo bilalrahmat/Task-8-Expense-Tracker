@@ -1,0 +1,236 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f4f9;
+    color: #263238;
+    min-height: 100vh;
+    padding: 35px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.heading h1 {
+    color: #172b4d;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.heading p {
+    color: #718096;
+    font-size: 14px;
+}
+
+.summary-card {
+    background: linear-gradient(135deg, #1769aa, #123d70);
+    color: white;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 22px;
+    box-shadow: 0 8px 20px rgba(23, 105, 170, 0.15);
+}
+
+.summary-card p {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+.summary-card h2 {
+    font-size: 32px;
+    margin: 12px 0;
+    overflow-wrap: anywhere;
+}
+
+.summary-card span {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.form-card,
+.history-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+}
+
+.form-card h2,
+.history-heading h2 {
+    color: #172b4d;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce2ea;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    background: white;
+}
+
+input:focus,
+select:focus {
+    border-color: #1769aa;
+    box-shadow: 0 0 0 3px rgba(23, 105, 170, 0.1);
+}
+
+.add-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #1769aa;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: #104d80;
+}
+
+.history-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.clear-btn {
+    border: none;
+    background: #fff0f0;
+    color: #d93025;
+    padding: 9px 13px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.clear-btn:hover {
+    background: #ffdddd;
+}
+
+.expense-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.expense-item:last-child {
+    border-bottom: none;
+}
+
+.expense-details {
+    min-width: 0;
+}
+
+.expense-details h3 {
+    font-size: 15px;
+    margin-bottom: 6px;
+    overflow-wrap: anywhere;
+}
+
+.expense-details p {
+    color: #84909e;
+    font-size: 12px;
+}
+
+.expense-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.expense-amount {
+    color: #172b4d;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.delete-btn {
+    border: none;
+    background: #fff0f0;
+    color: #d93025;
+    padding: 8px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #d93025;
+    color: white;
+}
+
+.empty-message {
+    text-align: center;
+    color: #999;
+    padding: 25px 0;
+    font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .heading h1 {
+        font-size: 25px;
+    }
+
+    .form-card,
+    .history-card {
+        padding: 18px;
+    }
+
+    .summary-card h2 {
+        font-size: 27px;
+    }
+
+    .expense-item {
+        align-items: flex-start;
+    }
+
+    .expense-right {
+        gap: 7px;
+    }
+
+    .expense-amount {
+        font-size: 12px;
+    }
+}
